@@ -40,7 +40,7 @@ Accepted values for the `<name>` parameter are:
 ### `/cs validate`
 * `/cs validate` checks whether your stat block is valid.
 
-This command will calculate the number of SP points you have given your level, and determine whether or not you have correctly spent that number on your stats.
+This command will calculate the number of SP you have given your level, and determine whether or not you have correctly spent that number on your stats.
 If your stats are invalid, a message will be displayed describing why.
 
 ### `/cs hp`
