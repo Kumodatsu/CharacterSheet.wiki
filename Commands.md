@@ -28,9 +28,9 @@ For example: `/cs roll str`
 * `/cs heal` does the same as `/cs heal combat`.
 
 ### `/cs level`
-* `/cs level <name>` sets your character's power level to the specified level.
+* `/cs level <level>` sets your character's power level to the specified level.
 
-Accepted values for the `<name>` parameter are:
+Accepted values for the `<level>` parameter are:
 * `novice`
 * `apprentice`
 * `adept`
