@@ -1,4 +1,3 @@
-# Commands
 The addon adds various slash commands to interact with its features.
 All commands added by the addon start with `/cs` followed by a space and the name of the command.
 Some commands take extra arguments, which are separated with spaces.
