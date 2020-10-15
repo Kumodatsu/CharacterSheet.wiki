@@ -32,3 +32,10 @@ Character specific data is stored in:
 
 To make a backup of your data, copy these files somewhere safe.
 To restore the data, copy the backup files back to the aforementioned locations.
+
+As of version 0.4.3, the character specific files no longer contain any important data.
+Backing up the account wide save file is sufficient.
+However, if you still have saves created before 0.4.3, you will have to log in
+and out once on each of the corresponding characters once to update the account wide file.
+Saves made before 0.4.1 will not transfer properly.
+0.4.1 is the earliest version for which its saves will load properly in newer versions.
