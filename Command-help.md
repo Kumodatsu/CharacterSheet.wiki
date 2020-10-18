@@ -1,12 +1,12 @@
-## Usage
+### Usage
 * `/cs help`
 * `/cs help <command>`
 
-## Description
+### Description
 `/cs help` shows an exhaustive list of the commands available in the addon.
 To get information about a specific command, use `/cs help <command>`.
 
-## Example
+### Example
 
     /cs help roll
 

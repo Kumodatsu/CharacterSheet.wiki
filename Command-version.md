@@ -1,5 +1,5 @@
-## Usage
+### Usage
 * `/cs version`
 
-## Description
+### Description
 `/cs version` shows the addon's current version in the chat.
