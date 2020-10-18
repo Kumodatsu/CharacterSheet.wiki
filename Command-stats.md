@@ -1,1 +1,5 @@
-`/cs stats` shows the stats you have and their values.
+### Usage
+* `/cs stats`
+
+### Description
+`/cs stats` shows the values of your stats in the chat.
