@@ -1,10 +1,10 @@
-## Usage
+### Usage
 * `/cs toggle <frame>` where `<frame>` is one of `edit`, `stats`
 
-## Description
+### Description
 `/cs toggle <frame>` toggles the specified UI frame on or off.
 
-## Example
+### Example
 
     /cs toggle stats
 
