@@ -1,7 +1,7 @@
 ### Usage
 * `/cs comm <channel> <msg>`
 
-where `<channel>` is one of `PARTY`, `RAID`, `GUILD`, `OFFICER`, `BATTLEGROUND`, `WHISPER`;
+`<channel>` is one of `PARTY`, `RAID`, `GUILD`, `OFFICER`, `BATTLEGROUND`, `WHISPER`
 
 `<msg>` is any string without spaces
 

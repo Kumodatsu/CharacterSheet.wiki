@@ -2,7 +2,7 @@
 * `/cs help`
 * `/cs help <command>`
 
-where `<command>` is the name of one of the addon's commands
+`<command>` is the name of one of the addon's commands
 
 ### Description
 `/cs help` shows an exhaustive list of the commands available in the addon.
